@@ -1,0 +1,29 @@
+# Mocks for shared packages. Generate with: make mocks
+template: testify
+packages:
+  github.com/thaiduong1705/common_pkgs/utils:
+    config:
+      dir: utils/mocks
+      pkgname: utils_mocks
+    interfaces:
+      PasswordUtil:
+        config:
+          structname: PasswordUtil
+          filename: password.go
+      StringGenerator:
+        config:
+          structname: StringGenerator
+          filename: string_generator.go
+  github.com/thaiduong1705/common_pkgs/jwt:
+    config:
+      dir: jwt/mocks
+      pkgname: jwt_mocks
+    interfaces:
+      Generator:
+        config:
+          structname: Generator
+          filename: generator.go
+      Validator:
+        config:
+          structname: Validator
+          filename: validator.go
